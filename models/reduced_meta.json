@@ -1,0 +1,22 @@
+{
+  "reduced_features": [
+    "tenure",
+    "MonthlyCharges",
+    "Contract",
+    "InternetService",
+    "TechSupport"
+  ],
+  "num": [
+    "tenure",
+    "MonthlyCharges"
+  ],
+  "cat": [
+    "Contract",
+    "InternetService",
+    "TechSupport"
+  ],
+  "cost_fn": 500,
+  "cost_fp": 50,
+  "train_churn_rate": 0.2653698707936959,
+  "train_rows": 7043
+}

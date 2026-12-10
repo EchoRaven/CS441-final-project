@@ -1,0 +1,3 @@
+row_id,source_url,tenure_months,MonthlyCharges,Contract,InternetService,TechSupport,Churn,notes
+1,https://www.reddit.com/r/Comcast_Xfinity/EXAMPLE,8,95,Month-to-month,Fiber optic,No,Yes,"EXAMPLE ROW - delete me. 8 months in, no contract, ~$95/mo fiber, no tech-support add-on, says they cancelled and switched."
+2,https://www.trustpilot.com/EXAMPLE,60,55,Two year,DSL,Yes,No,"EXAMPLE ROW - delete me. 5 years (60mo), 2-yr plan, ~$55/mo DSL, has support plan, says staying / happy."

@@ -1,0 +1,5 @@
+,Kaggle test (reduced),Real-world (self-collected)
+recall,0.816,0.308
+precision,0.496,0.25
+f1,0.617,0.276
+roc_auc,0.831,0.31

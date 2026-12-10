@@ -1,0 +1,94 @@
+|--- cat__Contract_Month-to-month <= 0.50
+|   |--- num__MonthlyCharges <= 0.96
+|   |   |--- cat__Contract_Two year <= 0.50
+|   |   |   |--- cat__StreamingMovies_Yes <= 0.50
+|   |   |   |   |--- cat__PaymentMethod_Electronic check <= 0.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- cat__PaymentMethod_Electronic check >  0.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- cat__StreamingMovies_Yes >  0.50
+|   |   |   |   |--- cat__gender_Female <= 0.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- cat__gender_Female >  0.50
+|   |   |   |   |   |--- class: 0
+|   |   |--- cat__Contract_Two year >  0.50
+|   |   |   |--- cat__PaymentMethod_Electronic check <= 0.50
+|   |   |   |   |--- num__SeniorCitizen <= 0.91
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- num__SeniorCitizen >  0.91
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- cat__PaymentMethod_Electronic check >  0.50
+|   |   |   |   |--- cat__OnlineSecurity_No <= 0.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- cat__OnlineSecurity_No >  0.50
+|   |   |   |   |   |--- class: 0
+|   |--- num__MonthlyCharges >  0.96
+|   |   |--- cat__Contract_Two year <= 0.50
+|   |   |   |--- num__MonthlyCharges <= 1.28
+|   |   |   |   |--- num__TotalCharges <= 1.93
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- num__TotalCharges >  1.93
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- num__MonthlyCharges >  1.28
+|   |   |   |   |--- num__TotalCharges <= 2.11
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- num__TotalCharges >  2.11
+|   |   |   |   |   |--- class: 0
+|   |   |--- cat__Contract_Two year >  0.50
+|   |   |   |--- num__MonthlyCharges <= 0.98
+|   |   |   |   |--- num__TotalCharges <= 1.49
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- num__TotalCharges >  1.49
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- num__MonthlyCharges >  0.98
+|   |   |   |   |--- num__TotalCharges <= 2.48
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- num__TotalCharges >  2.48
+|   |   |   |   |   |--- class: 0
+|--- cat__Contract_Month-to-month >  0.50
+|   |--- cat__InternetService_Fiber optic <= 0.50
+|   |   |--- num__tenure <= -1.13
+|   |   |   |--- cat__TechSupport_No <= 0.50
+|   |   |   |   |--- num__tenure <= -1.26
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- num__tenure >  -1.26
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- cat__TechSupport_No >  0.50
+|   |   |   |   |--- num__TotalCharges <= -0.91
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- num__TotalCharges >  -0.91
+|   |   |   |   |   |--- class: 0
+|   |   |--- num__tenure >  -1.13
+|   |   |   |--- cat__OnlineBackup_No <= 0.50
+|   |   |   |   |--- cat__PhoneService_Yes <= 0.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- cat__PhoneService_Yes >  0.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- cat__OnlineBackup_No >  0.50
+|   |   |   |   |--- num__TotalCharges <= -0.48
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- num__TotalCharges >  -0.48
+|   |   |   |   |   |--- class: 0
+|   |--- cat__InternetService_Fiber optic >  0.50
+|   |   |--- num__tenure <= -0.60
+|   |   |   |--- num__TotalCharges <= -0.95
+|   |   |   |   |--- cat__TechSupport_No <= 0.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- cat__TechSupport_No >  0.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- num__TotalCharges >  -0.95
+|   |   |   |   |--- cat__PaperlessBilling_No <= 0.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- cat__PaperlessBilling_No >  0.50
+|   |   |   |   |   |--- class: 1
+|   |   |--- num__tenure >  -0.60
+|   |   |   |--- num__tenure <= 0.45
+|   |   |   |   |--- cat__MultipleLines_No <= 0.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- cat__MultipleLines_No >  0.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- num__tenure >  0.45
+|   |   |   |   |--- cat__StreamingTV_No <= 0.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- cat__StreamingTV_No >  0.50
+|   |   |   |   |   |--- class: 0

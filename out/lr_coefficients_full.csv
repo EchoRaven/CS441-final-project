@@ -1,0 +1,46 @@
+feature,coef,abs
+num__tenure,-1.2751,1.2751
+cat__Contract_Two year,-0.7716,0.7716
+cat__Contract_Month-to-month,0.6569,0.6569
+num__TotalCharges,0.6369,0.6369
+cat__InternetService_DSL,-0.3362,0.3362
+cat__InternetService_Fiber optic,0.2839,0.2839
+cat__PaperlessBilling_No,-0.2608,0.2608
+cat__PhoneService_Yes,-0.2578,0.2578
+cat__PaymentMethod_Electronic check,0.2455,0.2455
+cat__OnlineSecurity_Yes,-0.2407,0.2407
+cat__TechSupport_Yes,-0.2255,0.2255
+cat__MultipleLines_No,-0.205,0.205
+cat__PaymentMethod_Credit card (automatic),-0.2045,0.2045
+cat__OnlineSecurity_No,0.1883,0.1883
+cat__Dependents_Yes,-0.1859,0.1859
+cat__TechSupport_No,0.1732,0.1732
+cat__OnlineBackup_Yes,-0.1696,0.1696
+num__MonthlyCharges,0.151,0.151
+cat__PaymentMethod_Mailed check,-0.141,0.141
+cat__OnlineBackup_No,0.1172,0.1172
+cat__PaperlessBilling_Yes,0.1135,0.1135
+cat__StreamingTV_No,-0.1125,0.1125
+cat__MultipleLines_No phone service,0.1104,0.1104
+cat__PhoneService_No,0.1104,0.1104
+num__SeniorCitizen,0.097,0.097
+cat__OnlineSecurity_No internet service,-0.095,0.095
+cat__StreamingMovies_No internet service,-0.095,0.095
+cat__InternetService_No,-0.095,0.095
+cat__StreamingTV_No internet service,-0.095,0.095
+cat__OnlineBackup_No internet service,-0.095,0.095
+cat__TechSupport_No internet service,-0.095,0.095
+cat__DeviceProtection_No internet service,-0.095,0.095
+cat__StreamingMovies_No,-0.0909,0.0909
+cat__DeviceProtection_Yes,-0.0856,0.0856
+cat__Partner_Yes,-0.085,0.085
+cat__gender_Male,-0.0785,0.0785
+cat__gender_Female,-0.0688,0.0688
+cat__Partner_No,-0.0623,0.0623
+cat__StreamingTV_Yes,0.0601,0.0601
+cat__MultipleLines_Yes,-0.0527,0.0527
+cat__PaymentMethod_Bank transfer (automatic),-0.0474,0.0474
+cat__Dependents_No,0.0385,0.0385
+cat__StreamingMovies_Yes,0.0385,0.0385
+cat__DeviceProtection_No,0.0333,0.0333
+cat__Contract_One year,-0.0327,0.0327
